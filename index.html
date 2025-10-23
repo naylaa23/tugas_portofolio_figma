@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Enayy<span class="dot">.</span></a>
+
+      <input type="checkbox" id="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="menu-toggle" aria-label="Buka navigasi" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="main navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="works.html" class="nav-link">Works</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="hero-heading">
+      <div class="hero-left">
+        <h1 id="hero-heading">Hi, saya Nayla Zalfa — <span class="muted">Frontend Developer & Creative Coder</span></h1>
+        <p class="lead">Saya menciptakan antarmuka web yang intuitif dan modern, menggabungkan desain estetis dengan performa optimal agar pengalaman pengguna terasa alami dan menyenangkan.</p>
+        <p class="hero-cta">
+          <a href="works.html" class="btn">Lihat Karya</a>
+          <a href="blog.html" class="btn btn-ghost">Baca Artikel</a>
+        </p>
+      </div>
+
+      <aside class="hero-right">
+        <img src="assets/pict1.jpg" alt="Foto profil Enayy" class="avatar">
+      </aside>
+    </section>
+
+    <section class="recent container">
+      <div class="section-head">
+        <h2>Postingan Terbaru</h2>
+        <a class="view-all" href="blog.html">Lihat semua</a>
+      </div>
+
+      <div class="posts-grid">
+        <article class="post-card">
+          <h3><a href="single-blog.html">Membangun Desain yang Konsisten di Setiap Halaman</a></h3>
+          <p class="meta">12 Okt 2025 &nbsp; | &nbsp; Design, UX</p>
+          <p>Pahami prinsip konsistensi visual, warna, dan tipografi agar pengguna merasa nyaman menjelajahi situs Anda.</p>
+        </article>
+
+        <article class="post-card">
+          <h3><a href="single-blog.html">Optimasi Layout dengan Flexbox & Grid</a></h3>
+          <p class="meta">28 Sep 2025 &nbsp; | &nbsp; CSS, Frontend</p>
+          <p>Cara mengombinasikan Flexbox dan CSS Grid untuk membangun layout yang responsif dan efisien di semua perangkat.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h2>Proyek Unggulan</h2>
+      <div class="works-grid">
+        <article class="work-item">
+          <img src="assets/pict2.png" alt="Website Edukasi Digital">
+          <div class="work-body">
+            <h3><a href="work-detail.html#sekolah">Website Edukasi Digital</a></h3>
+            <p class="badge">2025 • Education</p>
+            <p>Platform pembelajaran interaktif dengan fitur video, kuis, dan manajemen materi untuk pelajar SMA.</p>
+          </div>
+        </article>
+
+        <article class="work-item">
+          <img src="assets/pict3.png" alt="Dashboard Manajemen Bisnis">
+          <div class="work-body">
+            <h3><a href="work-detail.html#kasir">Dashboard Manajemen Bisnis</a></h3>
+            <p class="badge">2025 • Analytics</p>
+            <p>Sistem monitoring bisnis dengan visualisasi data real-time, laporan penjualan, dan kontrol stok cerdas.</p>
+          </div>
+        </article>
+
+        <article class="work-item">
+          <img src="assets/pict4.png" alt="Landing Page Startup">
+          <div class="work-body">
+            <h3><a href="work-detail.html#landing">Landing Page Startup</a></h3>
+            <p class="badge">2025 • Marketing</p>
+            <p>Halaman promosi minimalis dengan fokus pada storytelling dan konversi pengguna baru.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="#" class="s" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/n.nnanai?igsh=aG9zaG9hMnhwbGdn" class="s" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/zetaell_?t=dSBONhZKmTSMON_fwnDdjg&s=09" class="s" aria-label="X / Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="s" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <small>© 2025 Enayy - All rights reserved</small>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var t = document.getElementById('nav-toggle');
+      document.querySelectorAll('.main-nav a').forEach(function(a){
+        a.addEventListener('click', function(){ if(t) t.checked = false; });
+      });
+    });
+  </script>
+</body>
+</html>

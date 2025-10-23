@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Karya | Enayy Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Enayy<span class="dot">.</span></a>
+
+      <input type="checkbox" id="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="menu-toggle" aria-label="Buka navigasi" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="works.html" class="nav-link active">Works</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page work-detail-page">
+    <a href="works.html" class="backlink">← Kembali ke Works</a>
+
+    <article class="work-detail">
+      <h1 id="sekolah">Platform Edukasi Interaktif</h1>
+      <img src="assets/pict10.jpg" alt="Platform Edukasi Interaktif" class="work-detail-img">
+      <p class="meta">2025 • Education</p>
+      <p>Sistem pembelajaran online lengkap dengan video tutorial, kuis interaktif, dan dashboard untuk pengelolaan materi agar proses belajar lebih engaging dan mudah diakses.</p>
+
+      <hr class="divider">
+
+      <h2 id="kasir">Sistem Manajemen Penjualan</h2>
+      <img src="assets/pict11.png" alt="Sistem Manajemen Penjualan" class="work-detail-img">
+      <p class="meta">2025 • Business</p>
+      <p>Aplikasi web kasir yang dirancang untuk transaksi cepat, laporan penjualan real-time, dan manajemen inventori — antarmuka intuitif untuk staf operasional dan bisnis retail.</p>
+
+      <hr class="divider">
+
+      <h2 id="landing">Landing Page Produk</h2>
+      <img src="assets/pict12.png" alt="Landing Page Produk" class="work-detail-img">
+      <p class="meta">2025 • Marketing</p>
+      <p>Halaman promo produk digital dengan desain minimalis, navigasi ringan, dan call-to-action jelas yang meningkatkan konversi dan pengalaman pengguna secara keseluruhan.</p>
+    </article>
+  </main>
+
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="#" class="s" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/n.nnanai?igsh=aG9zaG9hMnhwbGdn" class="s" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/zetaell_?t=dSBONhZKmTSMON_fwnDdjg&s=09" class="s" aria-label="X / Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="s" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <small>© 2025 Enayy - All rights reserved</small>
+    </div>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var t = document.getElementById('nav-toggle');
+      document.querySelectorAll('.main-nav a').forEach(function(a){
+        a.addEventListener('click', function(){ if(t) t.checked = false; });
+      });
+    });
+  </script>
+</body>
+</html>
+
